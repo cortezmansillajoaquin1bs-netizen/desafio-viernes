@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafío Técnico: Simuladores Matemáticos</title>
+    <link rel="stylesheet" href="C:\Users\Usuario\OneDrive\Desktop\desafio viernes\css\styles.css">
+</head>
+<body>
+        <h1>Plataforma de Simuladores Interactivos</h1>
+            <h2>Ejercicio 1: Simulador de Transferencia de Calor</h2>
+
+            
+            <form id="form-calor">
+                <div class="form-group">
+                    <label for="t0">Temperatura Inicial :</label>
+                    <input type="number" id="t0" value="120" step="any" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="ts">Temperatura del Entorno :</label>
+                    <input type="number" id="ts" value="38" step="any" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="k">Constante :</label>
+                    <input type="number" id="k" value="0.45" step="any" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="t_time">Tiempo en horas :</label>
+                    <input type="number" id="t_time" value="3" step="any" min="0" required>
+                </div>
+                
+                <button type="button" id="btn-calcular-calor">Calcular Temperatura</button>
+            </form>
+
+            <div class="result-container">
+                <p>Resultado Final: <span id="resultado-calor" class="highlight">--</span> °F</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Ejercicio 2: Calculador de Combinaciones Complejas</h2>
+            <p class="formula">Fórmula: $C(n, r) = \frac{n!}{r!(n - r)!}$</p>
+            
+            <form id="form-combinaciones">
+                <h3>Grupo 1 (Elementos principales)</h3>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="n1">Total elementos ($n_1$):</label>
+                        <input type="number" id="n1" value="59" min="0" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="r1">Tomados de ($r_1$):</label>
+                        <input type="number" id="r1" value="5" min="0" required>
+                    </div>
+                </div>
+
+                <h3>Grupo 2 (Powerball)</h3>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="n2">Total elementos ($n_2$):</label>
+                        <input type="number" id="n2" value="35" min="0" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="r2">Tomados de ($r_2$):</label>
+                        <input type="number" id="r2" value="1" min="0" required>
+                    </div>
+                </div>
+                
+                <button type="button" id="btn-calcular-comb">Calcular Combinaciones Totales</button>
+            </form>
+
+            <div class="result-container">
+                <p>Combinaciones Posibles: <span id="resultado-combinaciones" class="highlight">--</span></p>
+            </div>
+        </section>
+
+    <script src="C:\Users\Usuario\OneDrive\Desktop\desafio viernes\java\java.js"></script>
+</body>
+</html>
